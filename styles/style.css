@@ -145,7 +145,8 @@ body{
         padding: 10%  ;
     }
     .cabecalho__menu{
-        justify-content: center;
+        align-items: center;
+        flex-direction: column;
     }
     .apresentacao{
         flex-direction:  column-reverse;
